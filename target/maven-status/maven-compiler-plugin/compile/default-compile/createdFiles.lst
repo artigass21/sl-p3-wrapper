@@ -1,0 +1,8 @@
+es\uni\legacywrapper\service\ParserService.class
+es\uni\legacywrapper\controller\DosboxController.class
+es\uni\legacywrapper\service\OCRService.class
+es\uni\legacywrapper\Application.class
+es\uni\legacywrapper\service\WrapperService.class
+es\uni\legacywrapper\controller\UiController.class
+es\uni\legacywrapper\model\ProgramDto.class
+es\uni\legacywrapper\model\LegacyUiModel.class
